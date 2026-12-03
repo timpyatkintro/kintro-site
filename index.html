@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Kintro - Fractional GTM Engineering for B2B</title>
+<meta name="description" content="Kintro pairs senior go-to-market judgment with the AI systems that execute it. Outbound engines built and run for B2B companies, by one operator, end to end.">
+<link rel="canonical" href="https://www.kintro.io/">
+<link rel="icon" href="assets/kintro-k.png">
+<link rel="apple-touch-icon" href="assets/kintro-k.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.kintro.io/">
+<meta property="og:title" content="Kintro - Fractional GTM Engineering for B2B">
+<meta property="og:description" content="Kintro pairs senior go-to-market judgment with the AI systems that execute it. Outbound engines built and run for B2B companies, by one operator, end to end.">
+<meta property="og:image" content="https://www.kintro.io/assets/og-home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kintro - Fractional GTM Engineering for B2B">
+<meta name="twitter:description" content="Kintro pairs senior go-to-market judgment with the AI systems that execute it. Outbound engines built and run for B2B companies, by one operator, end to end.">
+<meta name="twitter:image" content="https://www.kintro.io/assets/og-home.jpg">
+<meta name="robots" content="max-image-preview:large">
+<meta name="google-site-verification" content="NMF4qJlDaWzoYG9_pw5U6DkDZngjc8oWu07LLpjd8Ok">
+
+<!-- Cookie consent state + Google Analytics (GA4 G-68V0TMHBDR).
+     Same rules the Framer cookie banner applied: visitors in Europe start with analytics and ads
+     denied until they accept; everyone else starts granted. The choice is kept in the same
+     localStorage keys Framer used, so returning visitors keep their earlier answer. -->
+<script>
+(function () {
+  var EU = "BE.EL.LT.PT.BG.ES.LU.RO.CZ.FR.RE.GP.MQ.GF.YT.BL.MF.PM.WF.PF.NC.HU.SI.DK.FO.GL.HR.MT.SK.DE.IT.NL.AW.CW.SX.FI.AX.EE.CY.AT.SE.IE.LV.PL.UK.GB.AI.BM.IO.VG.KY.FK.GI.MS.PN.SH.TC.GG.JE.IM".split(".");
+  var isEU = false;
+  try {
+    var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    var lang = (navigator.language || (navigator.languages || [])[0] || "").toUpperCase();
+    isEU = tz.indexOf("Europe") === 0 || EU.some(function (c) { return lang.indexOf(c) !== -1; });
+  } catch (e) {}
+  var defaults = isEU
+    ? { necessary: true, preferences: false, analytics: false, marketing: false }
+    : { necessary: true, preferences: true, analytics: true, marketing: true };
+  var dismissed = false, autoAccepted = false, modes = defaults;
+  try {
+    dismissed = localStorage.getItem("framerCookiesDismissed") !== null;
+    autoAccepted = localStorage.getItem("framerCookiesAutoAccepted") !== null;
+    var saved = localStorage.getItem("framerCookiesConsentMode");
+    if (saved !== null && (dismissed || autoAccepted)) modes = JSON.parse(saved);
+  } catch (e) {}
+  function toGoogle(m) {
+    return {
+      functionality_storage: m.necessary ? "granted" : "denied",
+      security_storage: m.necessary ? "granted" : "denied",
+      ad_storage: m.marketing ? "granted" : "denied",
+      ad_user_data: m.marketing ? "granted" : "denied",
+      ad_personalization: m.marketing ? "granted" : "denied",
+      analytics_storage: m.analytics ? "granted" : "denied",
+      personalization_storage: m.preferences ? "granted" : "denied"
+    };
+  }
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.kintroConsent = { isEU: isEU, dismissed: dismissed, autoAccepted: autoAccepted, modes: modes, toGoogle: toGoogle };
+  gtag("consent", "default", toGoogle(modes));
+  gtag("js", new Date());
+  gtag("config", "G-68V0TMHBDR");
+})();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-68V0TMHBDR"></script>
+
+<!-- RB2B visitor identification -->
+<script>
+!function(key) {if (window.reb2b) return;window.reb2b = {loaded: true};var s = document.createElement("script");s.async = true;s.src = "https://ddwl4m2hdecbv.cloudfront.net/b/" + key + "/" + key + ".js.gz";document.getElementsByTagName("script")[0].parentNode.insertBefore(s, document.getElementsByTagName("script")[0]);}("1N5W0H7MLDO5");
+</script>
+
+<!-- Page shell. These rules are the ones Framer's embed frame applied around the page;
+     kept as they were so the page renders the same on its own. The page uses the visitor's
+     system font: the Inter web font was never loaded inside the Framer embed, so it is not loaded here. -->
+<style>
+  html, body { margin: 0; padding: 0; }
+  html body { background: rgb(250, 249, 245); }
+  body { display: flex; justify-content: center; align-items: center; position: relative; padding-bottom: 6.6px; }
+  :root { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  * { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+  h1, h2, h3, h4, h5, h6, p, figure { margin: 0; }
+  body, input, textarea, select, button { font-size: 12px; font-family: sans-serif; }
+
+  /* cookie notice (rebuilt from the Framer cookie banner) */
+  .ck-trigger { position: absolute; left: 24px; bottom: 24px; z-index: 1; background: none; border: none; padding: 0; color: rgb(51, 51, 51); font-size: 16px; font-family: sans-serif; cursor: pointer; white-space: nowrap; }
+  .ck-layer { position: fixed; right: 0; bottom: 0; z-index: 10; box-sizing: border-box; padding: 20px; display: flex; justify-content: flex-end; align-items: flex-end; pointer-events: none; max-width: 100%; }
+  .ck-card { pointer-events: auto; width: 100%; max-width: 360px; background: rgb(255, 255, 255); box-shadow: rgba(0, 0, 0, 0.05) 0 0 0 1px inset; border-radius: 14px; overflow: hidden; font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; opacity: 0; transform: translateY(10px); transition: opacity .25s ease, transform .25s ease; }
+  .ck-card.in { opacity: 1; transform: none; }
+  .ck-simple { display: flex; flex-direction: row; padding: 20px; gap: 20px; }
+  .ck-medium { padding: 20px; }
+  .ck-card p { line-height: 1.5; margin: 0; padding: 0; font-size: 14px; color: rgb(68, 68, 68); }
+  .ck-simple p { flex: 1; align-items: center; }
+  .ck-card p.ck-title { margin: 0 0 10px 0; font-weight: bold; color: rgb(0, 0, 0); }
+  .ck-card a { color: rgb(153, 153, 153); text-decoration: none; }
+  .ck-btns { display: flex; flex-direction: row; gap: 10px; margin-top: 16px; }
+  .ck-okwrap { display: flex; justify-content: center; align-items: center; }
+  .ck-btn { -webkit-appearance: none; appearance: none; width: auto; height: auto; border: none; padding: 10px; border-radius: 8px; background: rgb(238, 238, 238); color: rgb(68, 68, 68); font-family: inherit; font-size: 14px; line-height: 1; font-weight: 600; cursor: pointer; transition: opacity .15s; }
+  .ck-btn:hover { opacity: .6; }
+  .ck-btn:active { opacity: .4; }
+  .ck-btns .ck-btn { width: 100%; }
+  .ck-btn.ck-primary { background: rgb(0, 0, 0); color: rgb(255, 255, 255); }
+  .ck-btn:focus:not(:focus-visible), .ck-trigger:focus:not(:focus-visible) { outline-color: transparent; }
+</style>
+</head>
+<body>
+<!-- Kintro homepage v2. This file is the source of truth; it is served as is by GitHub Pages.
+     Order: hero -> track record -> proof -> method -> engine(interactive + tool stack) -> two ways -> working together -> footer.
+     Brand: warm paper #FAF9F5, verdigris #43B3AE, copper #B37643, plum #B34380 (rare). Blackletter K motif via brand PNG.
+     Engine is a progressive fold-out accordion (content visible if JS is off).
+     Motion layer (2026-07-05): scroll reveals + engine connector line + nav shadow, gated behind .js-anim
+     (skipped under prefers-reduced-motion, page fully visible with JS off). Hover lifts are pure CSS. -->
+<div id="kintro-site">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"ProfessionalService","@id":"https://kintro.io/#kintro","name":"Kintro","url":"https://kintro.io","email":"tim@kintro.io","description":"Kintro pairs senior go-to-market judgment with the AI systems that execute it. Fractional GTM engineering and outbound for B2B companies.","areaServed":"United States","address":{"@type":"PostalAddress","addressLocality":"New York","addressRegion":"NY","addressCountry":"US"},"founder":{"@id":"https://kintro.io/#tim"},"knowsAbout":["GTM engineering","AI sales automation","outbound systems","B2B go-to-market","lead generation","Clay"]},
+    {"@type":"Person","@id":"https://kintro.io/#tim","name":"Tim Preisenhammer","jobTitle":"Founder","email":"tim@kintro.io","worksFor":{"@id":"https://kintro.io/#kintro"},"alumniOf":"London School of Economics","address":{"@type":"PostalAddress","addressLocality":"New York","addressRegion":"NY","addressCountry":"US"}}
+  ]
+}
+</script>
+<style>
+  #kintro-site, #kintro-site *, #kintro-site *::before, #kintro-site *::after { box-sizing:border-box; margin:0; padding:0; }
+  /* Defensive: accent spans inside headings must never carry a border/background (a class-name clash with the engine accordion once gave them a top border). */
+  #kintro-site h1 .acc, #kintro-site h2 .acc, #kintro-site h3 .acc { border:0; background:none; box-shadow:none; }
+  #kintro-site {
+    --bg:#FAF9F5; --paper:#F3EFE6; --case-bg:#EAF4F2; --panel:#FFFFFF;
+    --border:#E5DECF; --hair:#EFEADF; --text:#2A2A2A; --muted:#6F6A60;
+    --verd:#43B3AE; --verd-deep:#2E8A86; --verd-soft:#E6F4F3;
+    --copper:#B37643; --copper-soft:#F5EBDF; --plum:#B34380;
+    --maxw:1080px;
+    font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--text); background:var(--bg); -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+    font-size:16px; line-height:1.6;
+  }
+  #kintro-site a { color:inherit; text-decoration:none; }
+  #kintro-site img { max-width:100%; display:block; }
+  #kintro-site .wrap { max-width:var(--maxw); margin:0 auto; padding:0 32px; }
+
+  #kintro-site .nav { position:sticky; top:0; z-index:50; background:rgba(250,249,245,0.85); backdrop-filter:saturate(140%) blur(10px); -webkit-backdrop-filter:saturate(140%) blur(10px); border-bottom:1px solid var(--hair); }
+  #kintro-site .nav-in { max-width:var(--maxw); margin:0 auto; padding:14px 32px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+  #kintro-site .nav img { height:30px; width:auto; }
+  #kintro-site .nav-links { display:flex; align-items:center; gap:26px; }
+  #kintro-site .nav-links a.txt { font-size:14px; font-weight:500; color:var(--muted); transition:color .15s; }
+  #kintro-site .nav-links a.txt:hover { color:var(--text); }
+  #kintro-site .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; font-weight:600; border-radius:10px; padding:11px 20px; font-size:14.5px; transition:transform .12s, filter .15s; cursor:pointer; white-space:nowrap; }
+  #kintro-site .btn-primary { background:var(--verd); color:var(--bg); border:2px solid var(--copper); }
+  #kintro-site .btn-primary:hover { filter:brightness(1.03); transform:translateY(-1px); }
+  #kintro-site .btn-ghost { background:transparent; color:var(--text); border:1.5px solid var(--copper); }
+  #kintro-site .btn-ghost:hover { background:var(--copper-soft); }
+
+  #kintro-site section { position:relative; padding:92px 0; scroll-margin-top:84px; }
+  #kintro-site [id] { scroll-margin-top:84px; }
+  #kintro-site .kicker { font-size:11.5px; letter-spacing:0.18em; text-transform:uppercase; font-weight:700; color:var(--copper); margin-bottom:16px; }
+  #kintro-site h2.sh { font-size:clamp(28px,3.4vw,40px); line-height:1.14; font-weight:600; letter-spacing:-0.018em; max-width:18ch; }
+  #kintro-site h2.sh .acc { color:var(--verd); }
+  #kintro-site h2.sh .plum { color:var(--plum); }
+  #kintro-site .rule { width:54px; height:3px; background:var(--verd); border-radius:2px; margin-top:20px; }
+  #kintro-site .lead { font-size:17px; line-height:1.6; color:var(--muted); max-width:60ch; margin-top:20px; }
+
+  #kintro-site .cta-inline { display:flex; align-items:center; justify-content:center; gap:16px; flex-wrap:wrap; margin-top:48px; text-align:center; }
+  #kintro-site .cta-inline span { font-size:16px; font-weight:500; color:var(--text); }
+
+  #kintro-site .kmark-bg { position:absolute; pointer-events:none; opacity:0.05; z-index:0; }
+  #kintro-site .kmark-bg img { width:100%; height:100%; object-fit:contain; }
+
+  /* hero */
+  #kintro-site .hero { padding:84px 0 90px; overflow:hidden; }
+  #kintro-site .hero-grid { display:grid; grid-template-columns:1.15fr 0.85fr; gap:56px; align-items:center; position:relative; z-index:1; }
+  #kintro-site .hero h1 { font-size:clamp(34px,5vw,58px); line-height:1.06; font-weight:600; letter-spacing:-0.025em; }
+  #kintro-site .hero h1 .acc { color:var(--verd); }
+  #kintro-site .hero .sub { font-size:19px; line-height:1.55; color:var(--muted); max-width:46ch; margin-top:24px; }
+  #kintro-site .hero .sub b { color:var(--text); font-weight:600; }
+  #kintro-site .hero-cta { display:flex; gap:14px; margin-top:34px; flex-wrap:wrap; }
+  #kintro-site .cred { margin-top:34px; padding-top:22px; border-top:1px solid var(--hair); font-size:13.5px; color:var(--muted); line-height:1.7; }
+  #kintro-site .cred .amt { color:var(--plum); font-weight:700; }
+  #kintro-site .cred .names { font-weight:500; color:var(--text); }
+  #kintro-site .shot-wrap { position:relative; justify-self:center; }
+  #kintro-site .shot-wrap .block { position:absolute; inset:18px -18px -18px 18px; background:var(--verd-soft); border:2px solid var(--verd); border-radius:20px; z-index:0; }
+  #kintro-site .shot-wrap img.shot { position:relative; z-index:1; width:360px; max-width:100%; aspect-ratio:4/3.4; object-fit:cover; object-position:48% 22%; border-radius:18px; border:3px solid var(--copper); box-shadow:0 18px 40px rgba(0,0,0,0.14); }
+  #kintro-site .shot-cap { position:relative; z-index:1; margin-top:16px; font-size:13px; color:var(--muted); text-align:center; }
+  #kintro-site .shot-cap b { color:var(--text); font-weight:600; }
+
+  /* track record */
+  #kintro-site .logos-label { font-size:11.5px; letter-spacing:0.12em; text-transform:uppercase; font-weight:700; color:var(--muted); margin:0 0 18px; }
+  #kintro-site .logos { display:flex; flex-wrap:wrap; gap:14px 30px; align-items:baseline; }
+  #kintro-site .logos span { font-size:21px; font-weight:600; letter-spacing:-0.01em; color:var(--text); opacity:0.82; }
+  #kintro-site .changed { margin-top:34px; font-size:16px; line-height:1.6; color:var(--text); border-left:3px solid var(--copper); padding-left:18px; max-width:64ch; }
+  #kintro-site .changed b { font-weight:600; }
+
+  /* cards (method) */
+  #kintro-site .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:40px; }
+  #kintro-site .card { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:26px; border-left:3px solid var(--verd); }
+  #kintro-site .card .num { font-size:13px; font-weight:700; color:var(--copper); }
+  #kintro-site .card h3 { font-size:18px; font-weight:600; letter-spacing:-0.01em; margin:8px 0 10px; }
+  #kintro-site .card p { font-size:14.5px; line-height:1.6; color:var(--muted); }
+  #kintro-site .punch { margin-top:30px; font-size:19px; font-weight:600; line-height:1.4; border-left:3px solid var(--verd); padding-left:20px; max-width:58ch; }
+
+  /* engine accordion */
+  #kintro-site .engine-acc { margin-top:36px; border-top:1px solid var(--border); position:relative; }
+  #kintro-site .acc-item { border-bottom:1px solid var(--border); }
+  #kintro-site .acc-head { display:flex; align-items:center; gap:18px; width:100%; text-align:left; background:none; border:none; cursor:pointer; padding:22px 4px; font:inherit; color:var(--text); }
+  #kintro-site .acc-head .n { width:30px; height:30px; flex:none; line-height:30px; text-align:center; background:var(--verd); color:var(--bg); border-radius:8px; font-size:14px; font-weight:700; position:relative; z-index:1; }
+  #kintro-site .acc-head .t { font-size:18px; font-weight:600; flex:1; }
+  #kintro-site .acc-head .chev { flex:none; color:var(--muted); transition:transform .25s; }
+  #kintro-site .acc-panel { padding-left:52px; color:var(--muted); font-size:15px; line-height:1.6; }
+  #kintro-site .acc-panel p { padding-bottom:22px; max-width:62ch; }
+  #kintro-site.js-ready .acc-panel { max-height:0; overflow:hidden; transition:max-height .3s ease; }
+  #kintro-site.js-ready .acc-item.open .acc-panel { max-height:240px; }
+  #kintro-site.js-ready .acc-item.open .acc-head .chev { transform:rotate(180deg); }
+
+  /* tool stack */
+  #kintro-site .toolstrip { margin-top:44px; }
+  #kintro-site .toolstrip .lab { font-size:11.5px; letter-spacing:0.12em; text-transform:uppercase; font-weight:700; color:var(--muted); margin-bottom:16px; }
+  #kintro-site .toolstrip .tools { display:flex; flex-wrap:wrap; gap:10px; }
+  #kintro-site .tool { display:flex; align-items:center; gap:8px; background:var(--panel); border:1px solid var(--border); border-radius:9px; padding:8px 13px; transition:border-color .2s; }
+  #kintro-site .tool:hover { border-color:var(--copper); }
+  #kintro-site .tool img { height:20px; width:20px; object-fit:contain; border-radius:4px; }
+  #kintro-site .tool span { font-size:13px; font-weight:500; color:var(--text); }
+
+  /* proof */
+  #kintro-site .proof { background:var(--case-bg); }
+  #kintro-site .pill { display:inline-block; font-size:11px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#fff; background:var(--verd); padding:6px 14px; border-radius:8px; }
+  #kintro-site .cases { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:40px; }
+  #kintro-site .case { background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:28px; display:flex; flex-direction:column; }
+  #kintro-site .case h3 { font-size:21px; font-weight:600; letter-spacing:-0.015em; line-height:1.2; margin:16px 0 14px; }
+  #kintro-site .case .meta { font-size:13.5px; line-height:1.6; color:var(--muted); margin-bottom:12px; }
+  #kintro-site .case .meta b { color:var(--text); font-weight:600; }
+  #kintro-site .case .impact { margin-top:auto; border-top:1px solid var(--hair); padding-top:16px; }
+  #kintro-site .case .impact .big { font-size:16px; font-weight:600; color:var(--verd-deep); line-height:1.4; }
+  #kintro-site .case .impact .ref { font-size:12.5px; color:var(--muted); margin-top:8px; }
+  #kintro-site .bench { margin-top:20px; background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:22px 26px; }
+  #kintro-site .bench .h { font-size:11px; letter-spacing:0.1em; text-transform:uppercase; font-weight:700; color:var(--copper); margin-bottom:12px; }
+  #kintro-site .bench .items { display:flex; flex-wrap:wrap; gap:10px; }
+  #kintro-site .bench .items span { font-size:13px; color:var(--text); background:var(--paper); border:1px solid var(--border); border-radius:8px; padding:8px 13px; }
+
+  /* two ways */
+  #kintro-site .offers { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:40px; }
+  #kintro-site .offer { background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:30px; }
+  #kintro-site .offer .when { font-size:13px; font-weight:600; color:var(--copper); margin-bottom:8px; }
+  #kintro-site .offer h3 { font-size:24px; font-weight:700; letter-spacing:-0.015em; margin-bottom:12px; }
+  #kintro-site .offer p { font-size:15px; line-height:1.6; color:var(--muted); }
+  #kintro-site .chips { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; align-items:center; }
+  #kintro-site .chips .lab { font-size:13px; color:var(--muted); margin-right:4px; }
+  #kintro-site .chips .chip { font-size:13px; font-weight:500; background:var(--paper); border:1px solid var(--border); border-radius:8px; padding:8px 14px; }
+
+  /* working together */
+  #kintro-site .phases { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:40px; }
+  #kintro-site .phase { background:var(--panel); border:1px solid var(--border); border-top:3px solid var(--verd); border-radius:14px; padding:26px; }
+  #kintro-site .phase .p { font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:700; color:var(--verd-deep); margin-bottom:10px; }
+  #kintro-site .phase h3 { font-size:18px; font-weight:600; margin-bottom:9px; }
+  #kintro-site .phase p { font-size:14px; line-height:1.6; color:var(--muted); }
+  #kintro-site .askbar { margin-top:44px; background:var(--verd); border-radius:18px; padding:40px 44px; display:flex; align-items:center; justify-content:space-between; gap:28px; flex-wrap:wrap; }
+  #kintro-site .askbar .t { color:#fff; }
+  #kintro-site .askbar .t h3 { font-size:27px; font-weight:700; letter-spacing:-0.015em; }
+  #kintro-site .askbar .t p { font-size:15px; color:var(--verd-soft); margin-top:8px; }
+  #kintro-site .askbar .btn-primary { background:var(--bg); color:var(--verd-deep); border-color:var(--copper); font-size:16px; padding:15px 26px; }
+
+  /* footer */
+  #kintro-site .foot { background:var(--paper); border-top:1px solid var(--border); padding:48px 0 40px; }
+  #kintro-site .foot-in { max-width:var(--maxw); margin:0 auto; padding:0 32px; display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap; }
+  #kintro-site .foot .left { display:flex; align-items:center; gap:14px; }
+  #kintro-site .foot .left img { height:36px; width:auto; }
+  #kintro-site .foot .left .tag { font-size:13px; color:var(--muted); line-height:1.5; }
+  #kintro-site .foot .right { font-size:13px; color:var(--muted); text-align:right; line-height:1.8; }
+  #kintro-site .foot .right a { color:var(--verd-deep); text-decoration:underline !important; text-underline-offset:2px; text-decoration-thickness:1px; }
+  #kintro-site .foot .right a:hover { color:var(--text); }
+  #kintro-site .foot .right .em { font-weight:600; }
+
+  /* motion layer - hover feedback is pure CSS; reveals and the engine connector only
+     activate under .js-anim, which JS adds unless the user prefers reduced motion.
+     With JS off nothing is ever hidden. */
+  #kintro-site h1, #kintro-site h2.sh { text-wrap:balance; }
+  #kintro-site a:focus-visible, #kintro-site button:focus-visible { outline:2px solid var(--verd-deep); outline-offset:3px; }
+  #kintro-site .card, #kintro-site .case, #kintro-site .offer, #kintro-site .phase, #kintro-site .tool { transition:transform .18s ease, box-shadow .18s ease, border-color .2s ease; }
+  #kintro-site .card:hover, #kintro-site .case:hover, #kintro-site .offer:hover, #kintro-site .phase:hover { transform:translateY(-2px); box-shadow:0 12px 28px rgba(42,42,42,0.08); border-color:#D9CFBB; }
+  #kintro-site .card:hover { border-left-color:var(--verd); }
+  #kintro-site .phase:hover { border-top-color:var(--verd); }
+  #kintro-site .tool:hover { transform:translateY(-1px); }
+  #kintro-site .acc-head:hover .chev { color:var(--text); }
+  #kintro-site .nav { transition:box-shadow .25s ease; }
+  #kintro-site .nav.scrolled { box-shadow:0 8px 24px rgba(42,42,42,0.06); }
+  #kintro-site.js-anim .rv { opacity:0; transform:translateY(14px); transition:opacity .55s ease, transform .55s cubic-bezier(0.22,0.61,0.36,1); }
+  #kintro-site.js-anim .rv.in { opacity:1; transform:none; }
+  #kintro-site.js-anim .rule { transform:scaleX(0); transform-origin:left; transition:transform .7s cubic-bezier(0.22,0.61,0.36,1) .15s; }
+  #kintro-site.js-anim .rule.in { transform:scaleX(1); }
+  #kintro-site.js-anim .engine-acc::before { content:""; position:absolute; left:18px; top:0; bottom:0; width:2px; background:var(--hair); }
+  #kintro-site.js-anim .engine-acc::after { content:""; position:absolute; left:18px; top:0; width:2px; height:var(--prog,0%); background:var(--verd); transition:height .2s linear; }
+  #kintro-site.js-anim .acc-head .n { background:#C9C2B4; transition:background .35s ease; }
+  #kintro-site.js-anim .acc-item.lit .acc-head .n { background:var(--verd); }
+
+  @media (max-width:860px){
+    #kintro-site section { padding:58px 0; }
+    #kintro-site .wrap, #kintro-site .nav-in, #kintro-site .foot-in { padding-left:20px; padding-right:20px; }
+    #kintro-site .nav-in { padding:12px 20px; gap:12px; }
+    #kintro-site .nav img { height:24px; }
+    #kintro-site .nav-links { gap:14px; }
+    #kintro-site .nav-links a.txt { font-size:13px; }
+    #kintro-site .nav .btn { padding:8px 13px; font-size:13px; }
+    #kintro-site .hero { padding:44px 0 52px; }
+    #kintro-site .hero-grid { grid-template-columns:1fr; gap:36px; }
+    #kintro-site .shot-wrap { order:-1; }
+    #kintro-site .shot-wrap img.shot { width:300px; }
+    #kintro-site .shot-wrap .block { inset:14px -14px -14px 14px; }
+    #kintro-site .grid3, #kintro-site .cases, #kintro-site .offers, #kintro-site .phases { grid-template-columns:1fr; }
+    #kintro-site .askbar { padding:30px 26px; }
+    #kintro-site .askbar .t h3 { font-size:22px; }
+    #kintro-site .foot-in { flex-direction:column; align-items:flex-start; }
+    #kintro-site .foot .right { text-align:left; }
+  }
+</style>
+
+<!-- NAV -->
+<div class="nav">
+  <div class="nav-in">
+    <a href="#top" aria-label="Kintro home"><img src="assets/kintro-wordmark.png" alt="Kintro"></a>
+    <div class="nav-links">
+      <a class="txt" href="#work">Work</a>
+      <a class="txt" href="#engine">The engine</a>
+      <a class="btn btn-primary" href="https://cal.com/tim-preisenhammer-02lzf5/15-min-meeting-from-website" target="_blank" rel="noopener">Book a call</a>
+    </div>
+  </div>
+</div>
+
+<a id="top"></a>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="kmark-bg" style="right:-80px; top:-40px; width:520px; height:520px;"><img src="assets/kintro-k.png" alt=""></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="kicker">GTM engineering &middot; New York City</div>
+        <h1>An ex-VP of Sales who builds <span class="acc">AI GTM engines</span>.</h1>
+        <p class="sub"><b>Kintro</b> pairs senior go-to-market judgment with the systems that execute it. One operator, end to end.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://cal.com/tim-preisenhammer-02lzf5/15-min-meeting-from-website" target="_blank" rel="noopener">Book a 15-min call</a>
+          <a class="btn btn-ghost" href="#work">See the work</a>
+        </div>
+        <div class="cred"><span class="amt">$40mm+</span> closed before Kintro, for <span class="names">Microsoft, Google, McKinsey and Blackstone</span>.</div>
+      </div>
+      <div class="shot-wrap">
+        <div class="block"></div>
+        <img class="shot" src="assets/tim-preisenhammer.jpg" alt="Tim Preisenhammer, founder of Kintro">
+        <div class="shot-cap"><b>Tim Preisenhammer</b> &middot; Founder, Kintro</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRACK RECORD -->
+<section id="operator">
+  <div class="wrap">
+    <div class="kicker">The operator</div>
+    <h2 class="sh">$40mm+ closed for the <span class="acc">buyers most teams never reach</span>.</h2>
+    <div class="rule"></div>
+    <div style="margin-top:40px;">
+      <div class="logos-label">Buyers closed as a VP of Sales, before Kintro</div>
+      <div class="logos">
+        <span>Microsoft</span><span>Google</span><span>Meta</span><span>McKinsey</span><span>JP Morgan</span><span>Stripe</span><span>Blackstone</span><span>Goldman Sachs</span><span>US Department of Energy</span>
+      </div>
+    </div>
+    <p class="changed">A decade carrying a number, then two years building the systems behind it. The judgment that closed those deals now runs as code, <b>Claude plus 20+ enrichment APIs</b>, operated by one person.</p>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section id="work" class="proof">
+  <div class="kmark-bg" style="left:-120px; bottom:-60px; width:480px; height:480px; opacity:0.04;"><img src="assets/kintro-k.png" alt=""></div>
+  <div class="wrap" style="position:relative; z-index:1;">
+    <div class="kicker">Proof</div>
+    <h2 class="sh">Real engagements, <span class="acc">hard outcomes</span>.</h2>
+    <div class="rule"></div>
+    <div class="cases">
+      <div class="case">
+        <span class="pill">Case study</span>
+        <h3>Scaling the partners' network</h3>
+        <p class="meta"><b>The client:</b> a boutique advisory collective of senior tech executives, alumni of Amazon, Apple, Google, Meta and Netflix, advising PE firms and boards.</p>
+        <p class="meta"><b>The problem:</b> growth ran entirely on the partners' personal relationships, and their buyers are near-impossible to reach cold.</p>
+        <p class="meta"><b>The build:</b> mapped ~20,000 senior connections, scored each by role and career history, and shipped a plain-English tool that surfaces which partner knows whom.</p>
+        <div class="impact"><div class="big">The firm's least-used asset became a queryable intro engine. The partners send the warm intros themselves.</div><div class="ref">Reference available.</div></div>
+      </div>
+      <div class="case">
+        <span class="pill">Case study</span>
+        <h3>From manual invites to one testable engine</h3>
+        <p class="meta"><b>The client:</b> a NYC seed-stage research-AI company.</p>
+        <p class="meta"><b>The problem:</b> one salesperson sent ~200 LinkedIn invites by hand, in disconnected campaigns that never compounded into learning.</p>
+        <p class="meta"><b>The build:</b> covered the full market, matched each person to the company's buyer personas from career history, ran linked cadences tested per persona, and rolled up the learnings.</p>
+        <div class="impact"><div class="big">162 accounts became 292 qualified net-new buyers, and the salesperson got back to selling.</div><div class="ref">Reference available.</div></div>
+      </div>
+    </div>
+    <div class="bench">
+      <div class="h">More builds on the bench</div>
+      <div class="items">
+        <span>Deal-sourcing for an employee-ownership PE thesis</span>
+        <span>Fund portfolio &rarr; ranked operator list</span>
+        <span>Pre-RFP signal mining from council transcripts</span>
+        <span>Day-one champion job-change tracking</span>
+        <span>Biographical personalization engines</span>
+      </div>
+    </div>
+    <div class="cta-inline">
+      <span>Want an engine like these for your team?</span>
+      <a class="btn btn-primary" href="https://cal.com/tim-preisenhammer-02lzf5/15-min-meeting-from-website" target="_blank" rel="noopener">Book a 15-min call</a>
+    </div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section id="approach" style="background:var(--paper);">
+  <div class="wrap">
+    <div class="kicker">How Kintro works</div>
+    <h2 class="sh">Find what works, then <span class="acc">scale it</span>.</h2>
+    <div class="rule"></div>
+    <div class="grid3">
+      <div class="card"><div class="num">01</div><h3>Find the kernel</h3><p>A motion that already closes, a founder's LinkedIn message or a warm-intro play, is the starting point. Kintro scales what works.</p></div>
+      <div class="card"><div class="num">02</div><h3>Diagnose the constraint</h3><p>When outbound stalls, one lever usually causes it: the targeting, the message, or the channel. Find which one moves before spending on volume.</p></div>
+      <div class="card"><div class="num">03</div><h3>Apply AI leverage</h3><p>Run the thing that works a thousand times over, with the same judgment carried into every touch.</p></div>
+    </div>
+    <p class="punch">Take what already works, and use AI to make it bigger. That is the whole method.</p>
+  </div>
+</section>
+
+<!-- THE ENGINE (interactive + tool stack) -->
+<section id="engine">
+  <div class="wrap">
+    <div class="kicker">The engine</div>
+    <h2 class="sh">The engine is a backbone. The <span class="acc">tuning is the work</span>.</h2>
+    <div class="rule"></div>
+    <p class="lead">Built on Claude Code and Clay. Every engagement runs the same five steps. The tuning of each step, and the providers chosen for it, is where the value sits.</p>
+    <div class="engine-acc">
+      <div class="acc-item">
+        <button class="acc-head" type="button"><span class="n">1</span><span class="t">Define the target</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="acc-panel"><p>The accounts drawn by structure, the ones that fit the thesis, built from what is verifiable about each company.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head" type="button"><span class="n">2</span><span class="t">Source across the spectrum</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="acc-panel"><p>From a single local owner on Google Maps to every executive at a Fortune 500. The right source is chosen for each target.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head" type="button"><span class="n">3</span><span class="t">Enrich and classify</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="acc-panel"><p>A full career biography for each person, then a classifier that sorts them into the client's own taxonomy.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head" type="button"><span class="n">4</span><span class="t">Rank the buyer</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="acc-panel"><p>One best-fit contact per account, chosen on the binding constraint that decides who is worth reaching.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head" type="button"><span class="n">5</span><span class="t">Choose the channel, shape the message</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="acc-panel"><p>The right channel for the buyer, LinkedIn, email or a warm intro, carrying a message built from a research finding.</p></div>
+      </div>
+    </div>
+    <div class="toolstrip">
+      <div class="lab">The stack, chosen per task</div>
+      <div class="tools">
+        <div class="tool"><img src="assets/tool-claude-code.png" alt=""><span>Claude Code</span></div>
+        <div class="tool"><img src="assets/tool-clay.png" alt=""><span>Clay</span></div>
+        <div class="tool"><img src="assets/tool-openai.png" alt=""><span>OpenAI</span></div>
+        <div class="tool"><img src="assets/tool-apollo.png" alt=""><span>Apollo</span></div>
+        <div class="tool"><img src="assets/tool-apify.png" alt=""><span>Apify</span></div>
+        <div class="tool"><img src="assets/tool-serper.png" alt=""><span>Serper</span></div>
+        <div class="tool"><img src="assets/tool-exa.png" alt=""><span>Exa</span></div>
+        <div class="tool"><img src="assets/tool-firecrawl.png" alt=""><span>Firecrawl</span></div>
+        <div class="tool"><img src="assets/tool-parallel.png" alt=""><span>Parallel</span></div>
+        <div class="tool"><img src="assets/tool-smartlead.png" alt=""><span>Smartlead</span></div>
+        <div class="tool"><img src="assets/tool-heyreach.jpg" alt=""><span>HeyReach</span></div>
+        <div class="tool"><img src="assets/tool-hubspot.png" alt=""><span>HubSpot</span></div>
+        <div class="tool"><img src="assets/tool-salesforce.png" alt=""><span>Salesforce</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TWO WAYS -->
+<section id="fit" style="background:var(--paper);">
+  <div class="wrap">
+    <div class="kicker">Who Kintro works with</div>
+    <h2 class="sh">Two ways to work, by <span class="plum">where the motion stands</span>.</h2>
+    <div class="rule"></div>
+    <p class="lead">US-based B2B firms. Kintro meets the go-to-market motion where it is.</p>
+    <div class="offers">
+      <div class="offer">
+        <div class="when">When the motion is still forming</div>
+        <h3>Run the experiments</h3>
+        <p>Test the open questions, who the real buyer is and what message lands, with messaging at scale on LinkedIn. Learn fast, before anyone commits to a motion.</p>
+      </div>
+      <div class="offer">
+        <div class="when">When a motion already works</div>
+        <h3>Scale what works</h3>
+        <p>Take a motion that already works, a founder's LinkedIn outreach or a warm-intro play, and use AI to make it bigger while keeping what made it work.</p>
+      </div>
+    </div>
+    <div class="chips">
+      <span class="lab">Focusing on</span>
+      <span class="chip">Series B+ firms</span>
+      <span class="chip">SMBs that want AI efficiencies</span>
+      <span class="chip">PE firms running portfolio-wide plays</span>
+    </div>
+  </div>
+</section>
+
+<!-- WORKING TOGETHER + CLOSE -->
+<section id="contact">
+  <div class="wrap">
+    <div class="kicker">Working together</div>
+    <h2 class="sh">A senior operator, <span class="acc">fractionally</span>.</h2>
+    <div class="rule"></div>
+    <p class="lead">Three phases. Start small, scale what earns it.</p>
+    <div class="phases">
+      <div class="phase"><div class="p">Phase 1 &middot; Scope</div><h3>Map the motion</h3><p>Map the motion that already works and define the buyer. A short, fixed-scope start.</p></div>
+      <div class="phase"><div class="p">Phase 2 &middot; Build</div><h3>Build the engine</h3><p>Build the engine and launch the first campaigns against it.</p></div>
+      <div class="phase"><div class="p">Phase 3 &middot; Run</div><h3>Run and hand off</h3><p>Operate it, consolidate the learnings, and hand it to your team or keep it running.</p></div>
+    </div>
+    <div class="askbar">
+      <div class="t"><h3>Ready to scale what works?</h3><p>A 15-minute call to see whether there is a fit.</p></div>
+      <a class="btn btn-primary" href="https://cal.com/tim-preisenhammer-02lzf5/15-min-meeting-from-website" target="_blank" rel="noopener">Book a 15-min call</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div class="foot">
+  <div class="foot-in">
+    <div class="left">
+      <img src="assets/kintro-wordmark.png" alt="Kintro">
+      <div class="tag">GTM engineering<br>New York City</div>
+    </div>
+    <div class="right">
+      <a class="em" href="mailto:tim@kintro.io">tim@kintro.io</a><br>
+      <a href="privacy">Privacy</a> &middot; &copy; 2026 Kintro, LLC
+    </div>
+  </div>
+</div>
+
+<script>
+  (function(){
+    var root = document.getElementById('kintro-site');
+    if (!root) return;
+    /* smooth in-page scroll (inline or same-origin iframe) */
+    root.querySelectorAll('a[href^="#"]').forEach(function(a){
+      a.addEventListener('click', function(e){
+        var id = this.getAttribute('href').slice(1);
+        if (!id) return;
+        var el = document.getElementById(id) || root.querySelector('[id="' + id + '"]');
+        if (!el) return;
+        e.preventDefault();
+        try {
+          if (window.frameElement && window.parent && window.parent !== window) {
+            var py = (window.parent.scrollY || window.parent.pageYOffset || 0);
+            var y = el.getBoundingClientRect().top + window.frameElement.getBoundingClientRect().top + py;
+            window.parent.scrollTo({ top: Math.max(0, y - 24), behavior: 'smooth' });
+          } else { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+        } catch (err) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      });
+    });
+    /* engine accordion: collapse only once JS runs, so content is never trapped if JS is off */
+    var items = root.querySelectorAll('.acc-item');
+    if (items.length) {
+      root.classList.add('js-ready');
+      items.forEach(function(item, i){
+        var head = item.querySelector('.acc-head');
+        var open = (i === 0);
+        if (open) item.classList.add('open');
+        head.setAttribute('aria-expanded', open ? 'true' : 'false');
+        head.addEventListener('click', function(){
+          var nowOpen = item.classList.toggle('open');
+          head.setAttribute('aria-expanded', nowOpen ? 'true' : 'false');
+        });
+      });
+    }
+    /* motion layer: scroll reveals, engine connector, nav shadow.
+       Skipped wholesale for prefers-reduced-motion; without it the page is simply static. */
+    var reduce = false;
+    try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (err) {}
+    if (!reduce && 'IntersectionObserver' in window) {
+      root.classList.add('js-anim');
+
+      /* reveals: collected per section in DOM order, staggered, cleaned up after playing
+         so the transition never fights the hover lift on cards */
+      var SEL = '.kicker, h1, h2.sh, .rule, .hero .sub, .hero-cta, .cred, .shot-wrap, .logos-label, .logos span, .changed, .pill, .case, .card, .punch, .lead, .engine-acc, .toolstrip, .bench, .cta-inline, .offer, .chips, .phase, .askbar';
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          if (!en.isIntersecting) return;
+          var el = en.target;
+          io.unobserve(el);
+          el.classList.add('in');
+          if (el.classList.contains('rv')) {
+            var d = parseFloat(el.style.transitionDelay || '0') * 1000;
+            setTimeout(function(){ el.classList.remove('rv', 'in'); el.style.transitionDelay = ''; }, d + 700);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+      root.querySelectorAll('section, .hero').forEach(function(sec){
+        var i = 0;
+        sec.querySelectorAll(SEL).forEach(function(el){
+          var d = Math.min(i * 0.06, 0.48); i++;
+          if (!el.classList.contains('rule')) {
+            el.classList.add('rv');
+            el.style.transitionDelay = d + 's';
+          }
+          io.observe(el);
+        });
+      });
+
+      /* engine connector + nav shadow, driven by one passive scroll listener */
+      var eng = root.querySelector('.engine-acc');
+      var nav = root.querySelector('.nav');
+      var accItems = root.querySelectorAll('.acc-item');
+      function onScroll(){
+        if (nav) nav.classList.toggle('scrolled', root.getBoundingClientRect().top < -10);
+        if (!eng) return;
+        var r = eng.getBoundingClientRect();
+        var vh = window.innerHeight || document.documentElement.clientHeight || 800;
+        var p = Math.max(0, Math.min(1, (vh * 0.8 - r.top) / r.height));
+        eng.style.setProperty('--prog', (p * 100) + '%');
+        var lineY = r.top + p * r.height;
+        accItems.forEach(function(it){
+          var n = it.querySelector('.n');
+          if (!n) return;
+          var c = n.getBoundingClientRect();
+          it.classList.toggle('lit', c.top + c.height / 2 <= lineY);
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+      onScroll();
+    }
+  })();
+</script>
+</div>
+
+<button class="ck-trigger" type="button" aria-label="Cookie Trigger" id="ck-trigger">Cookie Settings</button>
+
+<!-- Cookie notice behavior -->
+<script>
+(function () {
+  var st = window.kintroConsent;
+  if (!st) return;
+  var layer = null;
+  function save() {
+    try { localStorage.setItem("framerCookiesConsentMode", JSON.stringify(st.modes)); } catch (e) {}
+    if (window.gtag) { gtag("consent", "update", st.toGoogle(st.modes)); window.dataLayer.push({ event: "cookie_consent_update" }); }
+  }
+  function setAll(v) { st.modes = { necessary: v, preferences: v, analytics: v, marketing: v }; }
+  function close() {
+    if (!layer) return;
+    var l = layer; layer = null;
+    l.firstChild.classList.remove("in");
+    setTimeout(function () { l.remove(); }, 260);
+  }
+  function dismiss() {
+    st.dismissed = true;
+    try { localStorage.setItem("framerCookiesDismissed", "true"); } catch (e) {}
+    close();
+  }
+  function open() {
+    if (layer) return;
+    layer = document.createElement("div");
+    layer.className = "ck-layer";
+    var card = document.createElement("div");
+    card.className = "ck-card";
+    if (st.isEU) {
+      card.innerHTML = '<div class="ck-medium"><div><p class="ck-title">Cookie Settings</p>' +
+        '<p>We use cookies to enhance your experience, analyze site traffic and deliver personalized content. ' +
+        '<span>Read our <a href="privacy" target="_blank">Cookie Policy</a>.</span></p></div>' +
+        '<div class="ck-btns"><input class="ck-btn" type="button" value="Reject" data-ck="reject">' +
+        '<input class="ck-btn ck-primary" type="button" value="Accept" data-ck="accept"></div></div>';
+    } else {
+      card.innerHTML = '<div class="ck-simple"><p>We use cookies to personalize content, run ads, and analyze traffic.</p>' +
+        '<div class="ck-okwrap"><input class="ck-btn" type="button" value="Okay" data-ck="ok"></div></div>';
+    }
+    card.addEventListener("click", function (e) {
+      var k = e.target && e.target.getAttribute && e.target.getAttribute("data-ck");
+      if (!k) return;
+      if (k === "accept") { setAll(true); save(); }
+      if (k === "reject") { setAll(false); save(); }
+      dismiss();
+    });
+    layer.appendChild(card);
+    document.body.appendChild(layer);
+    requestAnimationFrame(function () { requestAnimationFrame(function () { card.classList.add("in"); }); });
+  }
+  document.getElementById("ck-trigger").addEventListener("click", open);
+  if (!st.dismissed) {
+    open();
+    if (!st.isEU && !st.autoAccepted) {
+      st.autoAccepted = true;
+      setAll(true);
+      try { localStorage.setItem("framerCookiesAutoAccepted", "true"); } catch (e) {}
+      save();
+    }
+  }
+})();
+</script>
+
+<!-- LinkedIn Insight Tag (partner 9559436) -->
+<script>
+_linkedin_partner_id = "9559436";
+window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+</script>
+<script>
+(function(l) {
+if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+window.lintrk.q=[]}
+var s = document.getElementsByTagName("script")[0];
+var b = document.createElement("script");
+b.type = "text/javascript";b.async = true;
+b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript><img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=9559436&fmt=gif"></noscript>
+</body>
+</html>
